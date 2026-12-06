@@ -8,7 +8,7 @@
   <p>
     <a href="https://github.com/CEOAmir?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0B2239?style=for-the-badge&logo=github&logoColor=BAE6FD" alt="Explore repositories" /></a>
     <a href="https://github.com/CEOAmir"><img src="https://img.shields.io/badge/Focus-Engineering-0B2239?style=for-the-badge&logo=rocket&logoColor=7DD3FC" alt="Engineering focus" /></a>
-    <a href="https://github.com/CEOAmir?tab=stars"><img src="https://img.shields.io/badge/Curiosity-Always_On-0B2239?style=for-the-badge&logo=星星&logoColor=7DD3FC" alt="Always curious" /></a>
+    <a href="https://github.com/CEOAmir?tab=stars"><img src="https://img.shields.io/badge/Curiosity-Always_On-0B2239?style=for-the-badge&logo=github&logoColor=7DD3FC" alt="Always curious" /></a>
   </p>
 </div>
 
