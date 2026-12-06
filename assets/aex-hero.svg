@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">ÆX — Engineering the future</title>
+  <desc id="desc">A deep-space inspired banner with orbital paths, a glowing planet, and the ÆX identity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050B18"/>
+      <stop offset=".52" stop-color="#0A1D35"/>
+      <stop offset="1" stop-color="#102F50"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#7DD3FC" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="35%" cy="28%" r="75%">
+      <stop offset="0" stop-color="#BDEBFF"/>
+      <stop offset=".22" stop-color="#38BDF8"/>
+      <stop offset=".7" stop-color="#14517C"/>
+      <stop offset="1" stop-color="#071426"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#7DD3FC" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <g fill="#DDF5FF">
+    <circle cx="92" cy="68" r="1.5" opacity=".8"/><circle cx="230" cy="288" r="1" opacity=".55"/>
+    <circle cx="390" cy="54" r="1.2" opacity=".7"/><circle cx="570" cy="300" r="1.4" opacity=".6"/>
+    <circle cx="760" cy="58" r="1" opacity=".65"/><circle cx="1040" cy="78" r="1.5" opacity=".8"/>
+    <circle cx="1110" cy="260" r="1" opacity=".6"/><circle cx="910" cy="320" r="1.2" opacity=".7"/>
+    <circle cx="500" cy="150" r="1" opacity=".4"/><circle cx="180" cy="180" r="1" opacity=".5"/>
+  </g>
+  <g transform="translate(890 180)">
+    <circle r="116" fill="none" stroke="#38BDF8" stroke-opacity=".18" stroke-width="1"/>
+    <circle r="94" fill="url(#planet)" opacity=".96"/>
+    <path d="M-91 18C-48 -8 6 -17 87 -5M-83 45C-30 20 24 16 77 25" fill="none" stroke="#BDEBFF" stroke-opacity=".16" stroke-width="9"/>
+    <ellipse rx="176" ry="48" transform="rotate(-22)" fill="none" stroke="#7DD3FC" stroke-opacity=".55" stroke-width="1.4"/>
+    <ellipse rx="205" ry="65" transform="rotate(-22)" fill="none" stroke="#38BDF8" stroke-opacity=".18" stroke-width="1"/>
+    <circle cx="166" cy="-66" r="4" fill="#BAE6FD" filter="url(#glow)"/>
+    <circle cx="-172" cy="69" r="3" fill="#38BDF8" filter="url(#glow)"/>
+  </g>
+  <path d="M64 282H690" stroke="url(#line)" stroke-width="1"/>
+  <path d="M64 290H430" stroke="#38BDF8" stroke-opacity=".18" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="78" y="158" fill="#EAF6FF" font-size="94" font-weight="700" letter-spacing="5">ÆX</text>
+    <text x="84" y="204" fill="#7DD3FC" font-size="17" font-weight="600" letter-spacing="5">ENGINEERING THE FUTURE</text>
+    <text x="84" y="242" fill="#C5D8E8" font-size="13" letter-spacing="2.4">SOFTWARE  /  SYSTEMS  /  EXPLORATION</text>
+    <text x="1120" y="326" text-anchor="end" fill="#7DD3FC" fill-opacity=".72" font-size="10" letter-spacing="2">INDEPENDENT DEVELOPER  •  OPEN TO DISCOVERY</text>
+  </g>
+</svg>
